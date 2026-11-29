@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadoras de Saúde</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="card">
+      <h1>Calculadora de IMC</h1>
+
+      <label>Peso (kg)
+        <input id="imc-peso" type="text" placeholder="Ex: 70">
+      </label>
+
+      <label>Altura (m)
+        <input id="imc-altura" type="text" placeholder="Ex: 1,75">
+      </label>
+
+      <button onclick="calcularIMC()">Calcular</button>
+      <p id="imc-resultado"></p>
+    </div>
+
+    <div class="card">
+      <h1>Taxa Metabólica Basal</h1>
+
+      <label>Sexo
+        <select id="tmb-sexo">
+          <option value="m">Masculino</option>
+          <option value="f">Feminino</option>
+        </select>
+      </label>
+
+      <label>Peso (kg)
+        <input id="tmb-peso" type="text" placeholder="Ex: 70">
+      </label>
+
+      <label>Altura (cm)
+        <input id="tmb-altura" type="text" placeholder="Ex: 175">
+      </label>
+
+      <label>Idade (anos)
+        <input id="tmb-idade" type="text" placeholder="Ex: 25">
+      </label>
+
+      <button onclick="calcularTMB()">Calcular</button>
+      <p id="tmb-resultado"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
